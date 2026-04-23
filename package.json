@@ -1,15 +1,15 @@
 {
-  "name": "backendlegalapp",
+  "name": "nyayamitra-backend",
   "version": "1.0.0",
-  "description": "Backend for Legal App using JSON Server",
-  "main": "index.js",
+  "description": "Backend for Nyayamitra Legal App",
+  "main": "server.js",
   "scripts": {
-    "start": "json-server --watch db.json --port 10000 --host 0.0.0.0"
+    "start": "node server.js"
   },
-  "keywords": [],
   "author": "Rohit Sharma",
   "license": "ISC",
   "dependencies": {
-    "json-server": "^0.17.4"
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
   }
 }
